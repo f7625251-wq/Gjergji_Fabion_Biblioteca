@@ -23,6 +23,10 @@ build_property._RazorSourceGeneratorDebug =
 build_property.EffectiveAnalysisLevelStyle = 10.0
 build_property.EnableCodeStyleSeverity = 
 
+[C:/Users/09ts-software/source/repos/Biblioteca/Biblioteca/Pages/Disponibilita.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlzcG9uaWJpbGl0YS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
 [C:/Users/09ts-software/source/repos/Biblioteca/Biblioteca/Pages/Error.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRXJyb3IuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
@@ -31,8 +35,16 @@ build_metadata.AdditionalFiles.CssScope =
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
+[C:/Users/09ts-software/source/repos/Biblioteca/Biblioteca/Pages/Noleggi.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTm9sZWdnaS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
 [C:/Users/09ts-software/source/repos/Biblioteca/Biblioteca/Pages/Privacy.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJpdmFjeS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/09ts-software/source/repos/Biblioteca/Biblioteca/Pages/Restituisci.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUmVzdGl0dWlzY2kuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
 [C:/Users/09ts-software/source/repos/Biblioteca/Biblioteca/Pages/Shared/_ValidationScriptsPartial.cshtml]

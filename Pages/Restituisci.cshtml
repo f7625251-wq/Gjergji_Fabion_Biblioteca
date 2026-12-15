@@ -1,0 +1,17 @@
+﻿@page
+@model Biblioteca.Pages.RestituisciModel
+@{
+}
+
+<h1>Restituisci Noleggio</h1>
+
+<form method="post">
+    <input asp-for="noleggio.IdNoleggio" placeholder="ID Noleggio" required />
+    <br />
+    <button class="btn btn-warning" type="submit">Restituisci Noleggio</button>
+</form>
+
+@if (ViewData["Esito"] is string esito)
+{
+    <p role="status">@esito</p>
+}

@@ -4,7 +4,39 @@
     ViewData["Title"] = "Home page";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+<div class="grid-container">
+    <form method="post">
+        <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+        <h1>Crea Noleggio</h1>
+
+        <input asp-for="utente.Nome" placeholder="Nome" required />
+        <input asp-for="utente.Cognome" placeholder="Cognome" required />
+        <br />
+        <input asp-for="libro.Titolo" placeholder="Titolo" required />
+        <input asp-for="libro.Autore" placeholder="Autore" required />
+        <br />
+
+        <button class="btn btn-success" type="submit">Crea Noleggio</button>
+
+        <div style="margin-top: 100px;">
+            <a class="btn btn-success" asp-page="/Restituisci">
+                Restituisci Noleggio
+            </a>
+
+            <a class="btn btn-success" asp-page="/Disponibilita">
+                Controlla Disponibilità
+            </a>
+
+            <a class="btn btn-success" asp-page="/Noleggi">
+                Visualizza Noleggi
+            </a>
+        </div>
+
+
+        @if (ViewData["Esito"] is string esito)
+        {
+            <p role="status">@esito</p>
+        }
+    </form>
 </div>

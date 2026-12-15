@@ -9,7 +9,6 @@
         public string Editore { get; set; } = "";
         public int AnnoPubblicazione { get; set; }
         public string Genere { get; set; } = "";
-        public bool Attivo { get; set; }
         public int CopieTotali { get; set; }
     }
 }

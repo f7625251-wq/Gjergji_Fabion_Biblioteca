@@ -1,0 +1,33 @@
+﻿@page
+@model Biblioteca.Pages.NoleggiModel
+@{
+}
+
+<h1>Noleggi</h1>
+
+@if (Model.NoleggiList.Count == 0)
+{
+    <p>Non ci sono noleggi disponibili.</p>
+}
+else
+{
+    <table>
+        <thead>
+            <tr>
+                <th>Utente</th>
+                <th>Libro</th>
+                <th>Data noleggio</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var noleggio in Model.NoleggiList)
+            {
+                <tr>
+                    <td>@noleggio.Nome @noleggio.Cognome</td>
+                    <td>@noleggio.Titolo</td>
+                    <td>@noleggio.DataNoleggio.ToString("g")</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
