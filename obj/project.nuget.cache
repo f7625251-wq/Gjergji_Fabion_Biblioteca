@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "dgSpecHash": "NzdGQMF79Ms=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\09ts-software\\source\\repos\\Biblioteca\\Biblioteca\\Biblioteca.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\09ts-software\\.nuget\\packages\\dapper\\2.1.100\\dapper.2.1.100.nupkg.sha512",
+    "C:\\Users\\09ts-software\\.nuget\\packages\\microsoft.bcl.cryptography\\10.0.15\\microsoft.bcl.cryptography.10.0.15.nupkg.sha512",
+    "C:\\Users\\09ts-software\\.nuget\\packages\\microsoft.data.sqlclient\\8.0.0\\microsoft.data.sqlclient.8.0.0.nupkg.sha512",
+    "C:\\Users\\09ts-software\\.nuget\\packages\\microsoft.data.sqlclient.extensions.abstractions\\8.0.0\\microsoft.data.sqlclient.extensions.abstractions.8.0.0.nupkg.sha512",
+    "C:\\Users\\09ts-software\\.nuget\\packages\\microsoft.data.sqlclient.internal.logging\\8.0.0\\microsoft.data.sqlclient.internal.logging.8.0.0.nupkg.sha512",
+    "C:\\Users\\09ts-software\\.nuget\\packages\\microsoft.data.sqlclient.sni.runtime\\8.0.0\\microsoft.data.sqlclient.sni.runtime.8.0.0.nupkg.sha512",
+    "C:\\Users\\09ts-software\\.nuget\\packages\\microsoft.sqlserver.server\\1.0.0\\microsoft.sqlserver.server.1.0.0.nupkg.sha512",
+    "C:\\Users\\09ts-software\\.nuget\\packages\\system.configuration.configurationmanager\\10.0.15\\system.configuration.configurationmanager.10.0.15.nupkg.sha512",
+    "C:\\Users\\09ts-software\\.nuget\\packages\\system.security.cryptography.pkcs\\10.0.15\\system.security.cryptography.pkcs.10.0.15.nupkg.sha512",
+    "C:\\Users\\09ts-software\\.nuget\\packages\\system.security.cryptography.protecteddata\\10.0.15\\system.security.cryptography.protecteddata.10.0.15.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "Il pacchetto 'Microsoft.Bcl.Cryptography' 10.0.15 presenta una vulnerabilità nota di gravità alta, https://github.com/advisories/GHSA-jhxf-6qff-p2jg",
+      "projectPath": "C:\\Users\\09ts-software\\source\\repos\\Biblioteca\\Biblioteca\\Biblioteca.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\09ts-software\\source\\repos\\Biblioteca\\Biblioteca\\Biblioteca.csproj",
+      "libraryId": "Microsoft.Bcl.Cryptography",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}
